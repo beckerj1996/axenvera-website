@@ -319,6 +319,18 @@ html {scroll-behavior: smooth;}
     font-weight: bold;
 }
 
+.portfolio-link {
+    display: block;
+    margin-top: 12px;
+    color: yellow;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.portfolio-link:hover {
+    text-decoration: underline;
+}
+
 .portfolio-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 0 15px rgba(255, 255, 0, 0.2);
